@@ -1,0 +1,24 @@
+{
+  "name": "com.sdasd.cinematic-letterbox",
+  "displayName": "Cinematic Letterbox",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "Tween-free reversible screen-space letterbox transitions.",
+  "license": "MIT",
+  "author": {
+    "name": "sdssdsdsddss",
+    "url": "https://github.com/sdssdsdsddss"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sdssdsdsddss/unity-cinematic-letterbox.git"
+  },
+  "documentationUrl": "https://github.com/sdssdsdsddss/unity-cinematic-letterbox#readme",
+  "samples": [
+    {
+      "displayName": "Quick Start",
+      "description": "Minimal Unity integration example",
+      "path": "Samples~/Quick Start"
+    }
+  ]
+}

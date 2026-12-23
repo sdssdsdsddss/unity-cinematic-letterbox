@@ -1,0 +1,1 @@
+{"name": "Reusable.Letterbox.Tests", "references": ["Reusable.Letterbox"], "includePlatforms": ["Editor"], "optionalUnityReferences": ["TestAssemblies"], "autoReferenced": false}
